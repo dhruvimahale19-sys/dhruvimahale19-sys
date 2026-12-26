@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Hi, I'm Dhruvi Mahale (@dhruvimahale19-sys) 👋
+# Hi, I'm Dhruvi Mahale
 
 **Beginner Web Developer · Learning React, TypeScript & Vite**
 
